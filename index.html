@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NextWave | Websites, SEO, Google and Apple Maps listings, social media and ads for local businesses</title>
-<meta name="description" content="NextWave helps local businesses get found and chosen online. Websites, local SEO, Google and Apple Maps listings, social media and ads. Start with a free one-page review.">
+<title>NextWave Digital | Websites, SEO, Google and Apple Maps listings, social media and ads for local businesses</title>
+<meta name="description" content="NextWave Digital helps local businesses get found and chosen online. Websites, local SEO, Google and Apple Maps listings, social media and ads. Start with a free one-page review.">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="NextWave">
-<meta property="og:title" content="NextWave | Marketing for local businesses">
+<meta property="og:site_name" content="NextWave Digital">
+<meta property="og:title" content="NextWave Digital | Marketing for local businesses">
 <meta property="og:description" content="Websites, local SEO, Google and Apple Maps listings, social media and ads. Start with a free one-page review.">
 <meta name="theme-color" content="#0b1f33">
 <link rel="canonical" href="https://zeerak24.github.io/nextwave/">
@@ -18,7 +18,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
-  "name": "NextWave",
+  "name": "NextWave Digital",
   "url": "https://zeerak24.github.io/nextwave/",
   "email": "nextwavedigital01@gmail.com",
   "description": "Marketing for local businesses: websites, local SEO, Google and Apple Maps listings, social media and ads.",
@@ -57,8 +57,10 @@
   .top { position: sticky; top: 0; z-index: 20; background: rgba(11, 31, 51, .92); backdrop-filter: blur(10px); color: #fff; }
   .top .wrap { display: flex; align-items: center; gap: 28px; height: 68px; }
   .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; font-size: 20px; letter-spacing: -0.02em; text-decoration: none; }
-  .brand b { font-weight: 800; }
+  .brand b { display: block; font-weight: 800; line-height: 1; }
+  .brand small { display: block; margin-top: 5px; font-size: 10px; font-weight: 700; line-height: 1; letter-spacing: .32em; text-transform: uppercase; color: rgba(255, 255, 255, .72); }
   .brand i { font-style: normal; color: var(--sea-bright); }
+  .brand svg { flex: none; }
   .top nav { display: flex; gap: 26px; margin-left: auto; font-size: 15px; }
   .top nav a { text-decoration: none; color: rgba(255, 255, 255, .82); }
   .top nav a:hover { color: #fff; }
@@ -149,6 +151,15 @@
     .grid, .steps { grid-template-columns: 1fr; }
     footer nav { margin-left: 0; }
   }
+  @media (max-width: 400px) {
+    .top .wrap { gap: 12px; }
+    .top .brand { font-size: 18px; gap: 8px; }
+    .top .btn { padding: 9px 14px; font-size: 14px; white-space: nowrap; }
+    .contact .box { padding: 22px; }
+    .way { padding: 14px; gap: 10px; }
+    .way .icon { width: 40px; height: 40px; }
+    .way b { font-size: 15px; }
+  }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     * { transition: none !important; }
@@ -160,9 +171,9 @@
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="NextWave home">
+    <a class="brand" href="#top" aria-label="NextWave Digital home">
       <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#12314d"/><path d="M5 14c3.7-4 7.3-4 11 0s7.3 4 11 0" fill="none" stroke="#19b5b0" stroke-width="3" stroke-linecap="round"/><path d="M5 21c3.7-4 7.3-4 11 0s7.3 4 11 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>
-      <b>Next<i>Wave</i></b>
+      <span><b>Next<i>Wave</i></b> <small>Digital</small></span>
     </a>
     <nav aria-label="Main">
       <a href="#services">Services</a>
@@ -180,7 +191,7 @@
       <div>
         <span class="eyebrow">Marketing for local businesses</span>
         <h1>More local customers. <em>Less guesswork.</em></h1>
-        <p class="lede">NextWave helps local businesses get found and chosen online: on Google, on Apple Maps, on social media and on their own website.</p>
+        <p class="lede">NextWave Digital helps local businesses get found and chosen online: on Google, on Apple Maps, on social media and on their own website.</p>
         <div class="cta">
           <a class="btn btn-sun" href="#contact">Get a free one-page review</a>
           <a class="btn btn-ghost" href="#services">See what we do</a>
@@ -307,8 +318,8 @@
 
 <footer>
   <div class="wrap">
-    <a class="brand" href="#top"><b>Next<i>Wave</i></b></a>
-    <span>© 2026 NextWave. All rights reserved.</span>
+    <a class="brand" href="#top" aria-label="NextWave Digital home"><span><b>Next<i>Wave</i></b> <small>Digital</small></span></a>
+    <span>© 2026 NextWave Digital. All rights reserved.</span>
     <nav aria-label="Footer">
       <a href="#services">Services</a>
       <a href="#how">How it works</a>
